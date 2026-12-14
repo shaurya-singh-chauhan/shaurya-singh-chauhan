@@ -6,7 +6,7 @@ I'm a final-year CS (AI & ML) student at VIT-AP. I like building AI products all
 
 - 🔭 Right now: building AI tools for product teams (feedback triage, LLM evals, unit economics)
 - 🎯 Looking for: **AI, Product and Full-Stack internships** (Bengaluru / Remote)
-- 📫 Reach me: [shauryasingh1223@gmail.com](mailto:shauryasingh1223@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shauryasinghchauhan-ai)
+- 📫 Reach me: [Portfolio](https://shaurya-portfolio-lemon.vercel.app) · [shauryasingh1223@gmail.com](mailto:shauryasingh1223@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shauryasinghchauhan-ai)
 
 ---
 
